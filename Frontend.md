@@ -50,6 +50,7 @@ Para usar los locales usados del lado del servidor del lado del cliente usamos l
 <script>
     I18n.t("some.scoped.translation");
 </script>
+```
 
 ## Formateo de numeros y fechas
 Para mostrar montos de monedas en las vistas:
@@ -65,4 +66,11 @@ number_with_precision(2000.34) # => 2.000,34
 Para mostrar fechas:
 ```ruby
 localize(objeto_date) # => 03/20/2016
+```
+
+Para enmascarar campos numericos en los formularios:
+
+```javascript
+NumberHelper.mascaraMoneda('.selector_de_los_inputs');
+NumberHelper.mascaraCantidad('.selector_de_los_inputs');
 ```
