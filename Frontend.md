@@ -50,3 +50,19 @@ Para usar los locales usados del lado del servidor del lado del cliente usamos l
 <script>
     I18n.t("some.scoped.translation");
 </script>
+
+## Formateo de numeros y fechas
+Para mostrar montos de monedas en las vistas:
+```ruby
+number_to_currency(10000) # => 10.000
+```
+
+Para mostrar cantidades en las vistas:
+```ruby
+number_with_precision(2000.34) # => 2.000,34
+```
+
+Para mostrar fechas:
+```ruby
+localize(objeto_date) # => 03/20/2016
+```
